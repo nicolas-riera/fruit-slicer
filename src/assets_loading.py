@@ -105,6 +105,40 @@ FRUITS_SRC = {
     )
 }
 
+POP_SFX_SRC = [
+    os.path.join(
+        BASE_DIR, "..", "assets", "sounds", "pop1.wav"
+        ),
+    os.path.join(
+        BASE_DIR, "..",  "assets", "sounds", "pop2.wav"
+        ),
+    os.path.join(
+        BASE_DIR, "..", "assets", "sounds", "pop3.wav")
+    ,
+    os.path.join(
+        BASE_DIR, "..", "assets", "sounds", "pop4.wav")
+    ,
+    os.path.join(
+        BASE_DIR, "..", "assets", "sounds", "pop5.wav")
+]
+
+BOMB_SFX_SRC = os.path.join(
+    BASE_DIR, "..", "assets", "sounds", "bomb.wav"
+)
+
+ICE_SFX_SRC = os.path.join(
+    BASE_DIR, "..", "assets", "sounds", "ice.wav"
+)
+
+MISS_SFX_SRC = os.path.join(
+    BASE_DIR, "..", "assets", "sounds", "miss.wav"
+)
+
+FAIL_SFX_SRC = os.path.join(
+    BASE_DIR, "..", "assets", "sounds", "fail.wav"
+)
+
+
 X_BLACK = pygame.image.load(os.path.join(BASE_DIR, "..", "assets", "img", "X_black.png"))
 X_BLACK_SCALED = pygame.transform.smoothscale(X_BLACK, (X_BLACK.get_size()[0]*0.1, X_BLACK.get_size()[1]*0.1))
 

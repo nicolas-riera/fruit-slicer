@@ -9,6 +9,7 @@ from src.game.fruits import *
 from src.game.keyboard_input import keyboard_input
 from src.popup import replay_menu_popup
 from src.best_score import *
+from src.assets_loading import *
 
 # Functions
 
@@ -56,15 +57,18 @@ def usr_slice(
         for key in to_delete:
             
             if fruits[key]["fruit_img"][0] == "bomb":
+                pygame.mixer.Sound(BOMB_SFX_SRC).play()
                 game_over = True
 
             elif fruits[key]["fruit_img"][0] == "ice":
+                pygame.mixer.Sound(ICE_SFX_SRC).play()
                 freeze = True
                 sliced_count += 1
                 freeze_time = time.monotonic()
                 del fruits[key]
 
             else:
+                pygame.mixer.Sound(random.choice(POP_SFX_SRC)).play()
                 sliced_count += 1
                 del fruits[key]
 
@@ -147,9 +151,10 @@ def game(screen, clock, my_fonts):
                 if out_fruits_id:
                     for id in out_fruits_id:
                         if fruits[id]["fruit_img"][0] != "bomb" and fruits[id]["fruit_img"][0] != "ice":
-                            
+                            pygame.mixer.Sound(MISS_SFX_SRC).play()
                             strike += 1
                             if strike >= 3:
+                                pygame.mixer.Sound(FAIL_SFX_SRC).play()
                                 game_over = True
                         del fruits[id]
 

@@ -15,8 +15,9 @@ MANGAT_FONT_PATH = os.path.join(BASE_DIR, "assets", "font", "mangat.ttf")
 # Main program
 
 if __name__ == "__main__":
-
+    pygame.mixer.pre_init(44100, -16, 2, 2048)
     pygame.init()
+    pygame.mixer.init(44100, -16, 2, 2048)
     pygame.font.init()
 
     pygame.display.set_caption("Fruit Slicer")

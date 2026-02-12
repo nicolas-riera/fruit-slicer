@@ -31,7 +31,7 @@ The goal is to react quickly, press the correct keys, and survive as long as pos
 
 ## Installation (Windows only)
 
-Download the latest release of the l'executable here: https://github.com/nicolas-riera/fruit-slicer/releases/latest
+Download the latest release of the executable here: https://github.com/nicolas-riera/fruit-slicer/releases/latest
 
 After downloading it, simply run ```Fruit-Slicer_[version].exe``` to launch the game.
 
